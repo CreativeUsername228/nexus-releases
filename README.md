@@ -6,8 +6,6 @@ NEXUS brings the things you use around your games and desktop together: game set
 
 [**Download for Windows**](https://github.com/CreativeUsername228/nexus-releases/releases/latest) · [All releases](https://github.com/CreativeUsername228/nexus-releases/releases) · [Report a problem](https://github.com/CreativeUsername228/nexus-releases/issues/new)
 
-> **Early release:** The currently published v0.2.0 installer is missing its cloud configuration and may display a Supabase error. A fix has been prepared for v0.2.1. Check the releases page for the corrected version.
-
 ## What you can do
 
 🎮 **Keep your setup together** — Store gaming profiles and settings, work with sensitivity tools, and keep local configuration history.
